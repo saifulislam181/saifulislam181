@@ -1,33 +1,53 @@
-<h1 align="center">Hi 👋, I'm Md Saiful Islam,Wellcome to my area.
-<h3 align="center">A passionate frontend, backend developer, Machine Learning and Network Engineer</h3>
+# Hi there, I'm Md. Saiful Islam 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saifulislam181&label=Profile%20views&color=0e75b6&style=flat" alt="saifulislam181" /> </p>
+### 🚀 Founder & Lead Architect @ Eco-ITAD | MSc Computer Science Graduate @ USW
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saifulislam181" alt="saifulislam181" /></a> </p>
+I am a Computer Science researcher, systems architect, and green-tech founder based in the United Kingdom. My work bridges the gap between **real-time hardware diagnostics** and **Scope 3 ESG compliance frameworks** to combat global e-waste.
 
-- 🔭 I’m currently working on [Natural Language Optimization](https://github.com/saifulislam181/Natural_Language_Optimization)
+---
 
-- 🌱 I’m currently learning **React, Laravel, ASP.NET**
+### 🔭 What I'm Working On
+- 🟢 **Eco-ITAD:** Developing an automated B2B SaaS platform that profiles enterprise hardware integrity and programmatically calculates Scope 3 ESG carbon mitigation metrics in real time.
+- 🔬 **Green Computing:** Researching hardware lifecycle optimization, NIST/ADISA compliant automated data wiping, and circular electronics economies.
 
-- 👯 I’m looking to collaborate on [Natural Language Optimization](https://github.com/saifulislam181/Natural_Language_Optimization)
+---
 
-- 🤝 I’m looking for help with [Natural Language Optimization](https://github.com/saifulislam181/Natural_Language_Optimization)
+### 📜 Research & Publications
+- 📄 **Preprint Paper:** *Eco-ITAD: A Real-Time Automated Hardware Diagnostics and Scope 3 ESG Compliance Framework for Sustainable E-Waste Management*
+- 🔗 **DOI Link:** [10.21203/rs.3.rs-10500424/v1](https://doi.org/10.21203/rs.3.rs-10500424/v1)
 
-- 📝 I regularly write articles on [IoMT Based m-Healthcare model for Type-2 Diabetes](IoMT Based m-Healthcare model for Type-2 Diabetes)
+---
 
-- 💬 Ask me about **HTML,CSS,JavaScript,Cotlin,Dart,Python**
+### 🛠️ Tech Stack & Focus Areas
 
-- 📫 How to reach me **saifulislam.cse.uiu@gmail.com**
+**Backend & Architecture:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=postman&logoColor=white)
+![Linux Telemetry](https://img.shields.io/badge/Linux%20Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/md-saiful-islam-b4332817b/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/saiful-islam-bappi-b4332817b/" height="30" width="40" /></a>
-<a href="https://www.facebook.com/saifjoyshree" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/saifjoyshree" height="30" width="40" /></a>
+**Frontend & Design:**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**DevOps, Tools & Compliance:**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Scope 3 ESG](https://img.shields.io/badge/Domain-Scope%203%20ESG%20%26%20ITAD-008000?style=for-the-badge)
+
+---
+
+### 📊 GitHub Analytics
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=saifulislam181&show_icons=true&theme=tokyonight&hide_border=true" alt="Saiful's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saifulislam181&theme=tokyonight&hide_border=true" alt="Saiful's GitHub Streak" width="48%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saifulislam181&show_icons=true&locale=en&layout=compact" alt="saifulislam181" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saifulislam181&show_icons=true&locale=en" alt="saifulislam181" /></p>
+### 📫 Connect with Me
+- 💼 **LinkedIn:** [Md Saiful Islam](https://www.linkedin.com/in/saifulislam181/)
+- 🔬 **ResearchGate:** [Md Saiful Islam](https://www.researchgate.net/profile/Md-Saiful-Islam-91?ev=hdr_xprf)
+- 📍 **Location:** Cardiff, Wales, United Kingdom
