@@ -41,8 +41,7 @@ I am a Computer Science researcher, systems architect, and green-tech founder ba
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats-git-masterrst-anuraghazra.vercel.app/api?username=saifulislam181&show_icons=true&theme=tokyonight&hide_border=true" alt="Saiful's GitHub Stats" width="49.5%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saifulislam181&theme=tokyonight&hide_border=true" alt="Saiful's GitHub Streak" width="49.5%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saifulislam181&theme=tokyonight&hide_border=true" alt="Saiful's Activity Graph" width="100%" />
 </p>
 
 ---
