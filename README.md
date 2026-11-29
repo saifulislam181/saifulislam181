@@ -1,6 +1,6 @@
 # Hi, I'm Md. Saiful Islam 👋
 
-### MSc Computer Science (Merit), University of South Wales · PhD applicant · Cardiff, UK
+### MSc Computer Science , University of South Wales · PhD applicant · Cardiff, UK
 
 I research **sustainable computing**: how to assess the condition of used IT hardware on-premise and account for the Scope 3 emissions avoided when it is reused instead of scrapped. I also work as an IT and data-centre infrastructure engineer.
 
