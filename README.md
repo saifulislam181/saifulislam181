@@ -1,52 +1,48 @@
-# Hi there, I'm Md. Saiful Islam 👋
+# Hi, I'm Md. Saiful Islam 👋
 
-### 🚀 Founder & Lead Architect @ Eco-ITAD | MSc Computer Science Graduate @ USW
+### MSc Computer Science (Merit), University of South Wales · PhD applicant · Cardiff, UK
 
-I am a Computer Science researcher, systems architect, and green-tech founder based in the United Kingdom. My work bridges the gap between **real-time hardware diagnostics** and **Scope 3 ESG compliance frameworks** to combat global e-waste.
-
----
-
-### 🔭 What I'm Working On
-- 🟢 **Eco-ITAD:** Developing an automated B2B SaaS platform that profiles enterprise hardware integrity and programmatically calculates Scope 3 ESG carbon mitigation metrics in real time.
-- 🔬 **Green Computing:** Researching hardware lifecycle optimization, NIST/ADISA compliant automated data wiping, and circular electronics economies.
+I research **sustainable computing**: how to assess the condition of used IT hardware on-premise and account for the Scope 3 emissions avoided when it is reused instead of scrapped. I also work as an IT and data-centre infrastructure engineer.
 
 ---
 
-### 📜 Research & Publications
-- 📄 **Preprint Paper:** *Eco-ITAD: A Real-Time Automated Hardware Diagnostics and Scope 3 ESG Compliance Framework for Sustainable E-Waste Management*
-- 🔗 **DOI Link:** [10.21203/rs.3.rs-10500424/v1](https://doi.org/10.21203/rs.3.rs-10500424/v1)
+### 🔭 Research focus
+- **IT asset disposition (ITAD):** telemetry-driven hardware health scoring for reuse decisions
+- **Embodied-carbon / Scope 3 accounting** for IT hardware, including AI accelerators
+- **Privacy-preserving diagnostics:** on-premise, zero-write operation
 
 ---
 
-### 🛠️ Tech Stack & Focus Areas
+### 📜 Publications & preprints
+- **Eco-ITAD: On-Premise Automated Hardware Diagnostics and Scope 3 Carbon Accounting for Sustainable IT Asset Disposition**
+  Md Saiful Islam, Joyshree Sarkar · Preprint (Research Square, v2)
+  [DOI 10.21203/rs.3.rs-10500424/v1](https://doi.org/10.21203/rs.3.rs-10500424/v1) · [Code](https://github.com/saifulislam181/eco-itad)
+- **EcoAccel-ITAD** · Preprint, 18 September 2026 (simulated-telemetry study)
 
-**Backend & Architecture:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=postman&logoColor=white)
-![Linux Telemetry](https://img.shields.io/badge/Linux%20Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Frontend & Design:**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**DevOps, Tools & Compliance:**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Scope 3 ESG](https://img.shields.io/badge/Domain-Scope%203%20ESG%20%26%20ITAD-008000?style=for-the-badge)
+🆔 ORCID: [0009-0000-9200-6335](https://orcid.org/0009-0000-9200-6335)
 
 ---
 
-### 📊 GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saifulislam181&theme=tokyonight&hide_border=true" alt="Saiful's Activity Graph" width="100%" />
-</p>
+### 🧪 Selected projects
+| Project | What it is |
+|---|---|
+| [Eco-ITAD](https://github.com/saifulislam181/eco-itad) | On-premise hardware diagnostics and carbon-accounting tool (Python, Flask) |
+| [USW FAQ Chatbot](https://github.com/saifulislam181/USW_FAQ_Chatbot) | MSc dissertation project |
+| [Unnayan Apps](https://github.com/saifulislam181/Unnayan-Apps_A-smart-complaint-managment-system) | BSc final-year project, complaint management app (graded 4.00/4.00) |
+| [Health Score Prediction](https://github.com/saifulislam181/HealthScore-Predict-with-Data-Maining) | Regression models, tuned Random Forest R² 0.92 |
+| [EDA & Hypothesis Testing](https://github.com/saifulislam181/EDA-and-Hypothesis-Testing) | Statistical analysis in Python |
 
 ---
 
-### 📫 Connect with Me
-- 💼 **LinkedIn:** [Md Saiful Islam](https://www.linkedin.com/in/saifulislam181/)
-- 🔬 **ResearchGate:** [Md Saiful Islam](https://www.researchgate.net/profile/Md-Saiful-Islam-91?ev=hdr_xprf)
-- 📍 **Location:** Cardiff, Wales, United Kingdom
+### 🛠️ Tech
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+---
+
+📫 **Contact:** saifulislam.cse.uiu@gmail.com · 🌐 [saifulislam181.github.io](https://saifulislam181.github.io/)
